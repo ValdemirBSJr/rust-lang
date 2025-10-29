@@ -21,7 +21,7 @@ Este repositório foi criado para armazenar e compartilhar códigos de exemplo e
 ## Contato
 Para mais informações, dúvidas, sugestões ou para contribuir com este projeto, entre em contato:
 
-- **E-mail**: [seu-email@example.com](mailto:seu-email@example.com)
-- **GitHub**: [https://github.com/seu-usuario](https://github.com/seu-usuario)
+- **E-mail**: [badmoon25@gmail.com](mailto:badmoon25@gmail.com)
+- **GitHub**: [https://github.com/ValdemirBSJr](https://github.com/ValdemirBSJr)
 
 Agradeço desde já a sua visita e espero que este repositório seja útil para o seu aprendizado e estudos da linguagem Rust!
